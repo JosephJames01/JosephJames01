@@ -8,8 +8,6 @@ I build end-to-end data science systems, from causal inference pipelines on inte
 
 ## 📌 Featured Projects
 
-### OLS Vs Gradient Descent + Elastic Net on Time Series Data
-[ML-basics](https://github.com/JosephJames01/ml-basics)
 
 ### 🔬 Research — Causal Inference (Co-authored with Prof. Julian Jamison)
 Co-authoring a causal inference paper with Prof. Julian Jamison — Oxford Global Priorities Institute, MIT J-PAL, and former World Bank Senior Economist.
@@ -38,11 +36,18 @@ Co-authoring a causal inference paper with Prof. Julian Jamison — Oxford Globa
 
 ---
 
+### OLS Vs Gradient Descent + Elastic Net on Time Series Data
+[ML-basics](https://github.com/JosephJames01/ml-basics)
+- An in depth look at OLS and gradient descent to find the solution for Beta within a regression model on time series data as well as Elastic Net for feature selection to predict Bitcoin's Price. 
+
+---
+
 ### ⏱️ Ultra-Low-Latency Athletics Timing System
 [SprintTiming →](https://github.com/JosephJames01/SprintTiming)
 - Hardware + software system for professional sprint timing with sub-millisecond precision
 - Wireless sensor architecture with real-time data transmission
 - **Stack:** C++, Arduino, embedded systems
+ 
 
 ---
 
