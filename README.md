@@ -75,8 +75,8 @@ Co-authoring a causal inference paper with Prof. Julian Jamison — Oxford Globa
 
 | Degree | Institution | Grade | Year |
 |---|---|---|---|
-| MSc Financial Technology | University of Exeter | 78% (ongoing) | 2025–2026 |
-| BEng Robotics Engineering | Cardiff Metropolitan University | 1st Class — 79% | 2021–2024 |
+| MSc Financial Technology | University of Exeter | 78% Distinction - Dean's Commendation| 2025–2026 |
+| BEng Robotics Engineering | Cardiff Metropolitan University | 1st Class | 2021–2024 |
 
 ---
 
