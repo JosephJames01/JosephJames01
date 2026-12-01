@@ -8,6 +8,9 @@ I build end-to-end data science systems, from causal inference pipelines on inte
 
 ## 📌 Featured Projects
 
+### OLS Vs Gradient Descent + Elastic Net on Time Series Data
+[ML-basics](https://github.com/JosephJames01/ml-basics)
+
 ### 🔬 Research — Causal Inference (Co-authored with Prof. Julian Jamison)
 Co-authoring a causal inference paper with Prof. Julian Jamison — Oxford Global Priorities Institute, MIT J-PAL, and former World Bank Senior Economist.
 - Pre-registered 3-country RCT (N=3,124; Nigeria & India) testing whether cognitive framing shifts normative policy preferences
